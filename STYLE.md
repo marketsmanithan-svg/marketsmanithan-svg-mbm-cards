@@ -27,5 +27,6 @@ Use `cardkit/build_cards.py` instead of the old templates/ HTML (those stay as r
 1. Write `content.json` like `cardkit/samples/content-2026-12-04.json` (brief + carousel slides: hook, story..., closing).
 2. Run `python3 cardkit/build_cards.py content.json OUTDIR` -> OUTDIR/brief.png, slide1.png ... (1080x1350).
 3. LOOK at every PNG. If text overflows, shorten the wording (brief: max 4 bullets of ~2 lines; story: 2-3 points) and rebuild.
+Slide 1 of the daily news carousel is an "index" slide (title, one-line sub, 3-5 items each with icon, company, short curiosity hook; numbers 02.. are the slide numbers of the stories, so keep the order identical). Evergreen carousels may use "hook" instead.
 Rules: every story slide has one `jargon` box (term + simple Malayalam meaning) for the hardest word on that slide; give the why and what-it-means, not just the headline; icons: factory car shield drone bank chart_up chart_down rupee laptop bolt globe building pill.
 Company logos: drop a PNG/SVG into `cardkit/logos/` (e.g. paras.png) and set "logo": "paras.png" on that slide; without a file a ticker monogram badge is drawn. Only use logo files the owner has supplied; do not download logos from the web.

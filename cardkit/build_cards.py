@@ -105,6 +105,22 @@ def brief_html(b, date):
 
 def slide_html(s, i, n, date):
     t = s["type"]
+    if t == "index":
+        rows = ""
+        for k, it in enumerate(s["items"]):
+            rows += f"""<div style="display:flex;align-items:center;gap:24px;padding:20px 0;border-bottom:3px solid #12233F14">
+ <div class=circ style="width:96px;height:96px;flex:none">{icon(it.get("icon","building"),58)}</div>
+ <div style="flex:1;min-width:0"><div style="font-family:'DejaVu Sans',sans-serif;font-weight:700;font-size:26px;letter-spacing:1px;color:#8A6A12">{esc(it["company"])}</div>
+ <div style="font-size:35px;line-height:1.4;font-weight:700">{esc(it["hook"])}</div></div>
+ <div style="font-family:Anton;font-size:44px;color:#C48A0B;flex:none">{k+2:02d}</div></div>"""
+        inner = f"""
+<div class=kick style="margin-top:26px">{esc(s.get("kicker","TODAY IN STOCKS"))}</div>
+<div class=t style="font-size:68px;margin:10px 0 6px">{s["title"]}</div>
+<div style="font-size:34px;color:#5b6b86;line-height:1.45;margin-bottom:12px;font-weight:400">{esc(s["sub"])}</div>
+<div style="border-top:6px solid #E0A92E;margin-top:8px">{rows}</div>
+<div style="flex:1"></div>
+<div style="text-align:center"><span class=chip style="background:#12233F;color:#fff;font-size:30px;padding:12px 38px">SWIPE →</span></div>"""
+        return page(inner, i, n, date, "@marketsbymanithan", f"{i+1} / {n}")
     if t == "hook":
         inner = f"""
 <div style="display:flex;justify-content:space-between;align-items:center;margin-top:40px">
