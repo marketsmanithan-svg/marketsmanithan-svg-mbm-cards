@@ -21,3 +21,11 @@ Fonts: Anton (English headlines/numbers), FreeSans bold (Malayalam), DejaVu Sans
 
 ## Publishing workflow
 Cards are committed to cards/YYYY-MM-DD/ in this public repo and served to Buffer by raw.githubusercontent.com URLs. Buffer posts are saved as DRAFTS only; the owner approves in chat and Claude then schedules (suggested IST times: brief 18:30, carousel 20:30).
+
+## Card kit v2 (current design, minimal and illustrative)
+Use `cardkit/build_cards.py` instead of the old templates/ HTML (those stay as reference only).
+1. Write `content.json` like `cardkit/samples/content-2026-12-04.json` (brief + carousel slides: hook, story..., closing).
+2. Run `python3 cardkit/build_cards.py content.json OUTDIR` -> OUTDIR/brief.png, slide1.png ... (1080x1350).
+3. LOOK at every PNG. If text overflows, shorten the wording (brief: max 4 bullets of ~2 lines; story: 2-3 points) and rebuild.
+Rules: every story slide has one `jargon` box (term + simple Malayalam meaning) for the hardest word on that slide; give the why and what-it-means, not just the headline; icons: factory car shield drone bank chart_up chart_down rupee laptop bolt globe building pill.
+Company logos: drop a PNG/SVG into `cardkit/logos/` (e.g. paras.png) and set "logo": "paras.png" on that slide; without a file a ticker monogram badge is drawn. Only use logo files the owner has supplied; do not download logos from the web.
