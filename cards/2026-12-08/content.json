@@ -1,0 +1,168 @@
+{
+ "date": "8 Dec 2026",
+ "brief": {
+  "headline": "<span class=r>NIFTY</span> +14, <span class=r>SENSEX</span> -71: വിപണി ഏകദേശം flat",
+  "subline": "ബാങ്ക് ഓഹരികളിലെ വിൽപ്പന നേട്ടം കുറച്ചു",
+  "source": "BusinessToday, Reuters",
+  "indices": [
+   {
+    "name": "SENSEX",
+    "value": "84,406.94",
+    "change": "-0.08%",
+    "dir": "down"
+   },
+   {
+    "name": "NIFTY 50",
+    "value": "25,935.35",
+    "change": "+0.05%",
+    "dir": "up"
+   },
+   {
+    "name": "NIFTY BANK",
+    "value": "64,155.65",
+    "change": "-0.17%",
+    "dir": "down"
+   }
+  ],
+  "bullets": [
+   "Nifty ഇടയ്ക്ക് 26,000 കടന്നു, പക്ഷേ നിലനിർത്താനായില്ല.",
+   "Midcap 100 0.82% ഉയർന്നു; Realty ഏകദേശം 2% കയറി.",
+   "Titan, HCLTech മുന്നേറി; BEL, NTPC, Axis താഴ്ന്നു.",
+   "US Fed പലിശ 25 bps കൂട്ടുമെന്നാണ് പൊതു പ്രതീക്ഷ."
+  ],
+  "jargon": {
+   "term": "US Fed / bps",
+   "meaning": "അമേരിക്കയുടെ കേന്ദ്ര ബാങ്കാണ് Fed. 25 bps = 0.25%. അവിടത്തെ പലിശ ഇന്ത്യൻ വിപണിയെയും ബാധിക്കാം."
+  },
+  "watch": "Fed തീരുമാനം: വ്യാഴം പുലർച്ചെ 12:30 (IST)."
+ },
+ "carousel": {
+  "slides": [
+   {
+    "type": "index",
+    "kicker": "STOCKS IN NEWS · 8 DEC",
+    "title": "ഇന്നത്തെ <span class=r>4 വലിയ</span> കമ്പനി വാർത്തകൾ",
+    "sub": "എന്താണ് സംഭവിച്ചത്, എന്താണ് അർത്ഥം, എന്താണ് ഇനിയും അറിയാത്തത്. Swipe ചെയ്യൂ.",
+    "items": [
+     {
+      "icon": "shield",
+      "company": "BHARAT FORGE · DATA PATTERNS · BEML",
+      "hook": "Fighter jet പദ്ധതി കിട്ടിയോ? കമ്പനികൾ പറയുന്നത്"
+     },
+     {
+      "icon": "bolt",
+      "company": "ADANI POWER",
+      "hook": "73 crore ഓഹരികൾ കൈമാറി. ആര് വിറ്റു?"
+     },
+     {
+      "icon": "building",
+      "company": "GODREJ PROPERTIES",
+      "hook": "ഒറ്റ ദിവസം എത്ര കോടിയുടെ വീട് വിറ്റു?"
+     },
+     {
+      "icon": "laptop",
+      "company": "WOCKHARDT",
+      "hook": "കമ്പനിയുടെ systems-ന് നേരെ ആക്രമണം"
+     }
+    ]
+   },
+   {
+    "type": "story",
+    "company": "Bharat Forge, Data Patterns, BEML",
+    "ticker": "AMCA PROJECT",
+    "monogram": "BF",
+    "icon": "shield",
+    "title": "₹15,000 crore fighter jet പദ്ധതി: റിപ്പോർട്ട് മാത്രം",
+    "points": [
+     "റിപ്പോർട്ടുകൾ പ്രകാരം ഇവരുടെ കൂട്ടായ്മയാണ് AMCA യുദ്ധവിമാനത്തിന്റെ 5 prototype-ന് L1.",
+     "ഔദ്യോഗിക അറിയിപ്പ് കിട്ടിയിട്ടില്ലെന്ന് കമ്പനികൾ വ്യക്തമാക്കി.",
+     "Data Patterns 9.6%, Bharat Forge 6.8%, BEML 1.3% ഉയർന്നു; എതിർ കൂട്ടായ്മയിലെ BEL താഴ്ന്നു."
+    ],
+    "jargon": {
+     "term": "L1 bidder / Prototype",
+     "meaning": "Tender-ൽ ഏറ്റവും കുറഞ്ഞ തുക പറഞ്ഞ കമ്പനിയാണ് L1. Prototype എന്നാൽ വൻതോതിൽ നിർമിക്കും മുമ്പുള്ള പരീക്ഷണ മാതൃക."
+    },
+    "source": "PTI, IANS, Reuters"
+   },
+   {
+    "type": "story",
+    "company": "Adani Power",
+    "ticker": "NSE: ADANIPOWER",
+    "monogram": "AP",
+    "icon": "bolt",
+    "title": "₹13,650 crore-ന്റെ block deal",
+    "points": [
+     "ഇന്ന് രാവിലെ ഏകദേശം 73.4 crore ഓഹരികൾ കൈമാറി; ഓഹരി വില ഇടിഞ്ഞു.",
+     "വിറ്റത് ഒരു വലിയ global fund ആണെന്ന് റിപ്പോർട്ടുകൾ. ഔദ്യോഗിക സ്ഥിരീകരണമില്ല.",
+     "ഇത്തരം ഇടപാടിൽ പണം പോകുന്നത് ഓഹരി വിറ്റയാൾക്കാണ്, കമ്പനിക്കല്ല."
+    ],
+    "tiles": [
+     {
+      "v": "₹187",
+      "l": "ഒരു ഓഹരിയുടെ ഏകദേശ വില"
+     },
+     {
+      "v": "73.4 Cr",
+      "l": "കൈമാറിയ ഓഹരികൾ"
+     }
+    ],
+    "jargon": {
+     "term": "Block deal",
+     "meaning": "വലിയ എണ്ണം ഓഹരികൾ വലിയ നിക്ഷേപകർ തമ്മിൽ ഒറ്റ ഇടപാടായി കൈമാറുന്നത്."
+    },
+    "source": "CNBC-TV18 reports via Kotak Neo, IIFL"
+   },
+   {
+    "type": "story",
+    "company": "Godrej Properties",
+    "ticker": "NSE: GODREJPROP",
+    "monogram": "GP",
+    "icon": "building",
+    "title": "Launch ദിവസം ₹2,300 crore വിൽപ്പന",
+    "points": [
+     "Mumbai-യിലെ Godrej Bandra Bay എന്ന luxury പദ്ധതിയിലാണിത്. RC Group ആണ് പങ്കാളി.",
+     "ഒരു പദ്ധതിയിൽ ഒറ്റ ദിവസത്തെ ഏറ്റവും ഉയർന്ന വിൽപ്പനയാണെന്ന് കമ്പനി പറയുന്നു.",
+     "എത്ര വീടുകൾ വിറ്റു എന്ന് ഞങ്ങൾ കണ്ട റിപ്പോർട്ടുകളിൽ ഇല്ല."
+    ],
+    "tiles": [
+     {
+      "v": "₹2,300 Cr",
+      "l": "ആദ്യ ദിവസത്തെ വിൽപ്പന മൂല്യം"
+     }
+    ],
+    "jargon": {
+     "term": "Sales value (Bookings)",
+     "meaning": "ആളുകൾ book ചെയ്ത വീടുകളുടെ ആകെ വില. ഇത് ഉടൻ കമ്പനിയുടെ വരുമാനമോ ലാഭമോ ആകുന്നില്ല."
+    },
+    "source": "Company filing via Upstox, EquityBulls"
+   },
+   {
+    "type": "story",
+    "company": "Wockhardt",
+    "ticker": "NSE: WOCKPHARMA",
+    "monogram": "WK",
+    "icon": "laptop",
+    "title": "Wockhardt-ന് നേരെ ransomware ആക്രമണം",
+    "points": [
+     "Ransomware ആക്രമണം ഉണ്ടായെന്ന് കമ്പനി exchange-നെ അറിയിച്ചു.",
+     "വിദഗ്ധരുടെ സഹായത്തോടെ അന്വേഷണവും systems വീണ്ടെടുക്കലും നടക്കുന്നു.",
+     "Data ചോർന്നോ, ബിസിനസിനെ എത്ര ബാധിക്കും എന്നത് ഇനിയും വ്യക്തമല്ല."
+    ],
+    "tiles": [
+     {
+      "v": "-4.2%",
+      "l": "ഇന്നത്തെ ഓഹരി വില മാറ്റം"
+     }
+    ],
+    "jargon": {
+     "term": "Ransomware",
+     "meaning": "Computer-ലെ files പൂട്ടിയിട്ട്, തുറന്നു തരാൻ പണം ആവശ്യപ്പെടുന്ന തരം ദോഷകരമായ software."
+    },
+    "source": "Company filing via Upstox, Reuters"
+   },
+   {
+    "type": "closing"
+   }
+  ]
+ }
+}
