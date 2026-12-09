@@ -1,0 +1,186 @@
+{
+ "date": "9 Dec 2026",
+ "brief": {
+  "headline": "<span class=r>SENSEX</span> +106, <span class=r>NIFTY</span> +28: IT മുന്നിൽ",
+  "subline": "Fed തീരുമാനത്തിന് മുമ്പ് വിപണി ജാഗ്രതയിൽ",
+  "source": "NSE, BSE, HDFC Sky, Upstox",
+  "indices": [
+   {
+    "name": "SENSEX",
+    "value": "84,512.45",
+    "change": "+0.13%",
+    "dir": "up"
+   },
+   {
+    "name": "NIFTY 50",
+    "value": "25,963.35",
+    "change": "+0.11%",
+    "dir": "up"
+   },
+   {
+    "name": "NIFTY BANK",
+    "value": "-",
+    "change": "+0.22%",
+    "dir": "up"
+   }
+  ],
+  "bullets": [
+   "Nifty IT 1.41%, PSU Bank 1.36% ഉയർന്നു; Realty, FMCG താഴ്ന്നു.",
+   "Eternal ഏകദേശം 6% ഉയർന്ന് Nifty-യിൽ ഒന്നാമത്.",
+   "Adani Enterprises ഏകദേശം 2% ഇടിഞ്ഞ് മുന്നിലെ losers-ൽ.",
+   "NSE-യിൽ 1,666 ഓഹരി ഉയർന്നു, 1,946 താഴ്ന്നു."
+  ],
+  "jargon": {
+   "term": "Breadth",
+   "meaning": "എത്ര ഓഹരികൾ ഉയർന്നു, എത്ര താഴ്ന്നു എന്ന കണക്ക്. Index ഉയർന്നിട്ടും കൂടുതൽ ഓഹരി താഴ്ന്നാൽ breadth ദുർബലം."
+  },
+  "watch": "US Fed തീരുമാനം, crude oil, FII flows ശ്രദ്ധിക്കുക."
+ },
+ "carousel": {
+  "slides": [
+   {
+    "type": "index",
+    "kicker": "STOCKS IN NEWS · 9 DEC",
+    "title": "ഇന്നത്തെ <span class=r>4 വലിയ</span> കമ്പനി വാർത്തകൾ",
+    "sub": "ഓരോന്നും ലളിതമായി: എന്താണ് സംഭവിച്ചത്, എന്താണ് അർത്ഥം. Swipe ചെയ്ത് അറിയൂ.",
+    "items": [
+     {
+      "icon": "chart_up",
+      "company": "ETERNAL & SWIGGY",
+      "hook": "Swiggy 10% ചാടി, Eternal 52-week high-ൽ. കാരണം?"
+     },
+     {
+      "icon": "laptop",
+      "company": "INFOSYS",
+      "hook": "TITAN Group ആരാണ്? ഏത് കമ്പനിയാണ് ഇത്?"
+     },
+     {
+      "icon": "bolt",
+      "company": "POWER GRID",
+      "hook": "₹374 crore ചെലവിടുന്നത് ഒരു വയറിന് വേണ്ടി"
+     },
+     {
+      "icon": "drone",
+      "company": "BHARAT FORGE",
+      "hook": "India-യുടെ stealth fighter ആര് നിർമിക്കും?"
+     }
+    ]
+   },
+   {
+    "type": "story",
+    "company": "Eternal & Swiggy",
+    "ticker": "NSE: ETERNAL, SWIGGY",
+    "monogram": "ET",
+    "icon": "chart_up",
+    "title": "Instamart ചില നഗരങ്ങളിൽ കുറയ്ക്കുമോ?",
+    "points": [
+     "റിപ്പോർട്ടുകൾ പ്രകാരം Instamart ഏകദേശം 10 ചെറിയ നഗരങ്ങളിൽ പ്രവർത്തനം കുറയ്ക്കാൻ ആലോചിക്കുന്നു; കമ്പനി സ്ഥിരീകരിച്ചിട്ടില്ല.",
+     "Swiggy 10% വരെ ഉയർന്നു; Eternal 6%+ ഉയർന്ന് 52-week high തൊട്ടു.",
+     "മത്സരം കുറയുമോ എന്ന പ്രതീക്ഷയെന്ന് analysts."
+    ],
+    "tiles": [
+     {
+      "v": "6%+",
+      "l": "Eternal ഇന്ന്"
+     },
+     {
+      "v": "~10",
+      "l": "നഗരങ്ങൾ (റിപ്പോർട്ട്)"
+     }
+    ],
+    "jargon": {
+     "term": "Quick commerce",
+     "meaning": "10-20 മിനിറ്റിൽ സാധനങ്ങൾ വീട്ടിലെത്തിക്കുന്ന സേവനം (Blinkit, Instamart)."
+    },
+    "source": "Business Today, Upstox, Kotak Neo"
+   },
+   {
+    "type": "story",
+    "company": "Infosys",
+    "ticker": "NSE: INFY",
+    "monogram": "IN",
+    "icon": "laptop",
+    "title": "TITAN Group-മായി Infosys-ന്റെ AI കരാർ",
+    "points": [
+     "Belgium ആസ്ഥാനമായ building materials കമ്പനി TITAN Group-മായി long-term AI collaboration (Dec 8).",
+     "Manufacturing, supply chain-ൽ AI കൊണ്ടുവരാൻ Infosys Topaz ഉപയോഗിക്കും.",
+     "കരാർ മൂല്യം പുറത്തുവിട്ടിട്ടില്ല. Tata-യുടെ Titan Company അല്ല."
+    ],
+    "tiles": [
+     {
+      "v": "~2%",
+      "l": "Infosys ഇന്ന്"
+     },
+     {
+      "v": "N/A",
+      "l": "കരാർ മൂല്യം (പുറത്തുവിട്ടിട്ടില്ല)"
+     }
+    ],
+    "jargon": {
+     "term": "Digital transformation",
+     "meaning": "Software, data, AI ഉപയോഗിച്ച് കമ്പനിയുടെ പ്രവർത്തനം പുതുക്കുന്നത്."
+    },
+    "source": "Infosys press release, 8 Dec 2026"
+   },
+   {
+    "type": "story",
+    "company": "Power Grid Corporation",
+    "ticker": "NSE: POWERGRID",
+    "monogram": "PG",
+    "icon": "bolt",
+    "title": "₹373.86 crore OPGW project-ന് അനുമതി",
+    "points": [
+     "Northern Region-ലെ നിലവിലെ transmission lines-ൽ OPGW സ്ഥാപിക്കാൻ ₹373.86 crore Dec 8-ന് അംഗീകരിച്ചു.",
+     "വൈദ്യുതി ലൈൻ സംരക്ഷിക്കുകയും fibre communication നൽകുകയും ചെയ്യുന്ന വയർ.",
+     "2029 ജൂലൈ 21-നകം പൂർത്തിയാക്കണം."
+    ],
+    "tiles": [
+     {
+      "v": "₹373.86 Cr",
+      "l": "അംഗീകരിച്ച നിക്ഷേപം"
+     },
+     {
+      "v": "36 mo",
+      "l": "പൂർത്തിയാക്കാനുള്ള സമയം"
+     }
+    ],
+    "jargon": {
+     "term": "OPGW",
+     "meaning": "Optical Ground Wire: ടവറിന് മുകളിലെ വയർ, ഉള്ളിൽ fibre ഉണ്ട്."
+    },
+    "source": "Company filing, HDFC Sky"
+   },
+   {
+    "type": "story",
+    "company": "Bharat Forge",
+    "ticker": "NSE: BHARATFORG",
+    "monogram": "BF",
+    "icon": "drone",
+    "title": "AMCA stealth fighter: ₹15,000 crore project",
+    "points": [
+     "റിപ്പോർട്ടുകൾ പ്രകാരം (ANI, Dec 7) Bharat Forge നയിക്കുന്ന consortium AMCA fighter-ന്റെ 5 prototypes നിർമിക്കും. BEML, Data Patterns പങ്കാളികൾ.",
+     "ADA (DRDO) ഒപ്പം ചേർന്നാണ് വികസനം. ആദ്യ prototype പറക്കൽ 2029-ൽ പ്രതീക്ഷിക്കുന്നു.",
+     "ഇത് prototype ഘട്ടം മാത്രം; series production പിന്നീടാണ്. കമ്പനി പ്രഖ്യാപനം ഇവിടെ കണ്ടിട്ടില്ല."
+    ],
+    "tiles": [
+     {
+      "v": "₹15,000 Cr",
+      "l": "റിപ്പോർട്ട് ചെയ്ത project"
+     },
+     {
+      "v": "5",
+      "l": "prototypes"
+     }
+    ],
+    "jargon": {
+     "term": "Prototype",
+     "meaning": "ആദ്യ പരീക്ഷണ മാതൃക. ഇത് പറത്തി പരിശോധിച്ച ശേഷമേ വൻതോതിലുള്ള നിർമാണത്തിലേക്ക് പോകൂ."
+    },
+    "source": "Business Today (ANI), 7 Dec 2026"
+   },
+   {
+    "type": "closing"
+   }
+  ]
+ }
+}
