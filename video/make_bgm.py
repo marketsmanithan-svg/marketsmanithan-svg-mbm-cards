@@ -82,7 +82,7 @@ for sct in sections:
     riser(sct); impact(sct, 0.8)
 impact(b[-1] - 2.0, 1.0)
 for i_, s_ in enumerate(sc):
-    for h_ in s_.get("hits", []): impact(b[i_] + float(h_), 0.7)
+    for h_ in s_.get("hits", []): impact(b[i_] + float(h_) * float(s_.get("stretch", 1)), 0.7)
 # reverb
 ir = np.exp(-np.arange(int(1.8 * sr)) / (0.45 * sr)) * rng.standard_normal(int(1.8 * sr)); ir[:50] = 0
 wl = fftconvolve(L, ir)[:n]; wr = fftconvolve(R, ir[::-1] * 1.0)[:n]

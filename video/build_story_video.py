@@ -57,7 +57,7 @@ for si, s in enumerate(SC):
     for k, (r, a) in enumerate(zip(rects, attrs)):
         x, y, w, h = r; pad = 30
         box = (max(0, x - pad), max(0, y - pad), min(W, x + w + pad), min(H, y + h + pad))
-        L = dict(a=a, box=box, t0=float(a.get("in", 0)), dur=float(a.get("dur", 0.6)), anim=a.get("anim", "up"),
+        L = dict(a=a, box=box, t0=float(a.get("in", 0)) * float(s.get("stretch", 1)), dur=float(a.get("dur", 0.6)), anim=a.get("anim", "up"),
                  tout=float(a["out"]) if "out" in a else None, cnt="to" in a)
         if not L["cnt"]:
             lp = os.path.join(out, f"s{si+1}_L{k}.png"); chrome(url + f"#L{k}", lp)
@@ -65,7 +65,7 @@ for si, s in enumerate(SC):
         else:
             L["font"] = ImageFont.truetype(ANTON, int(a.get("fs", 160))); L["rect"] = r
         layers.append(L)
-    shakes = [float(t) for t in s.get("shake", [])]
+    shakes = [float(t) * float(s.get("stretch", 1)) for t in s.get("shake", [])]
     tmp = os.path.join(out, f"tmp{si+1}.mp4"); fin = os.path.join(out, f"sc{si+1}.mp4")
     ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-vf", f"fade=t=in:st=0:d=0.25,fade=t=out:st={d-0.3}:d=0.3", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
@@ -104,6 +104,8 @@ for si, s in enumerate(SC):
             X, Y = int(x0 + dx), int(y0 + dy)
             cx0, cy0 = max(0, -X), max(0, -Y); cx1, cy1 = min(im.width, W - X), min(im.height, H - Y)
             if cx1 > cx0 and cy1 > cy0: fr.alpha_composite(im.crop((cx0, cy0, cx1, cy1)), (X + cx0, Y + cy0))
+        z = 1 + 0.04 * t / d; cw, ch = W / z, H / z
+        fr = fr.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
         A = np.array(fr.convert("RGB"))
         for st in shakes:
             if 0 <= t - st < 0.35:

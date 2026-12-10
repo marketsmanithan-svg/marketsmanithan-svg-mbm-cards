@@ -28,7 +28,7 @@ for i, s in enumerate(d["scenes"]):
             if pi: seg.append(np.zeros(int(SHORT * SR)))
             seg.append(tts(ph, pace))
     a = np.concatenate(seg); L = len(a) / SR
-    s["seconds"] = max(float(s["seconds"]), math.ceil((L + 1.0) * 2) / 2)
+    s0 = float(s["seconds"]); s["seconds"] = max(s0, math.ceil((L + 1.0) * 2) / 2); s["stretch"] = round(min(s["seconds"] / s0, 2.2), 3)
     lead = np.zeros(int(0.35 * SR)); tail = np.zeros(int((s["seconds"] - L - 0.35) * SR))
     track += [lead, a, tail]; start += s["seconds"]; print(i + 1, round(L, 2), s["seconds"], flush=True)
 v = np.concatenate(track); v = v / (np.abs(v).max() + 1e-9) * 0.9
