@@ -77,10 +77,12 @@ def riser(end, length=2.4):
     sweep = np.sin(2 * np.pi * (200 + 1800 * (tt / length) ** 2) * tt)
     add((nz * 0.5 + sweep * 0.35) * (tt / length) ** 2.2, end - length, 0, 0.5)
 impact(0.0, 0.9)
-sections = [b[1], b[2], b[3], b[-2]]   # highlights, market, first story, recap
+sections = sorted(set([b[i] for i in (1, 2, 3) if i < len(b) - 1] + [b[-2]]))
 for sct in sections:
     riser(sct); impact(sct, 0.8)
 impact(b[-1] - 2.0, 1.0)
+for i_, s_ in enumerate(sc):
+    for h_ in s_.get("hits", []): impact(b[i_] + float(h_), 0.7)
 # reverb
 ir = np.exp(-np.arange(int(1.8 * sr)) / (0.45 * sr)) * rng.standard_normal(int(1.8 * sr)); ir[:50] = 0
 wl = fftconvolve(L, ir)[:n]; wr = fftconvolve(R, ir[::-1] * 1.0)[:n]

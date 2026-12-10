@@ -16,6 +16,16 @@ ICONS = {
  'box': '<path d="M60 12l44 22v52L60 108 16 86V34z"/><path d="M16 34l44 22 44-22M60 56v52"/><path class=a d="M38 23l44 22"/>',
 }
 
+ICONS.update({
+ "phone": '<rect x="34" y="10" width="52" height="100" rx="9"/><path class=a d="M52 94h16"/><path class=a d="M46 40h28M46 54h20"/>',
+ "store": '<path d="M16 50h88v56H16zM10 50l10-34h80l10 34"/><path class=a d="M48 106V76h24v30"/><path class=a d="M10 50c0 8 12 8 12 0 0 8 12 8 12 0 0 8 12 8 12 0"/>',
+ "scooter": '<circle cx="26" cy="88" r="14"/><circle cx="94" cy="88" r="14"/><path d="M26 88h44l14-40h14"/><path class=a d="M40 40h30v24H40z"/><path d="M70 64l-4 24"/>',
+ "home": '<path d="M14 58L60 18l46 40"/><path d="M26 50v56h68V50"/><path class=a d="M50 106V78h20v28"/>',
+ "tag": '<path d="M12 60V16h44l52 52-44 44z"/><circle class=a cx="34" cy="38" r="8"/>',
+ "pin": '<path d="M60 108s-34-36-34-62a34 34 0 0 1 68 0c0 26-34 62-34 62z"/><circle class=a cx="60" cy="46" r="12"/>',
+ "flame": '<path d="M60 110c-26 0-40-18-40-40 0-24 22-36 22-60 18 10 34 30 34 48 6-6 8-14 8-20 10 10 16 24 16 34 0 22-14 38-40 38z"/><path class=a d="M60 110c-12 0-18-8-18-18 0-12 18-22 18-34 10 10 18 20 18 34 0 10-6 18-18 18z"/>',
+})
+
 def icon(name, size, stroke="#12233F", accent="#E0A92E"):
     p = ICONS.get(name, ICONS["building"])
     return (f'<svg width="{size}" height="{size}" viewBox="0 0 120 120" fill="none" stroke="{stroke}" stroke-width="5" '

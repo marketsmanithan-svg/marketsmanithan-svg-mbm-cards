@@ -1,0 +1,24 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 25%,#1B3358 0%,#0E1D38 55%,#08111F 100%);font-family:'FreeSans',sans-serif;font-weight:700;color:#FBF7EC;position:relative;overflow:hidden}
+body.layer{background:transparent!important}
+body.layer *{visibility:hidden}
+body.layer .tgt,body.layer .tgt *{visibility:visible}
+body.layer .tgt .mv,body.layer .tgt .mv *{visibility:hidden}
+body.base .mv,body.base .mv *{visibility:hidden}
+.hd{position:absolute;left:70px;right:70px;top:56px;display:flex;justify-content:space-between;align-items:center}
+.hd .l{display:flex;align-items:center;gap:18px;font-family:Anton;font-weight:400;font-size:34px;letter-spacing:4px}.hd img{height:62px}
+.hd .r{font-family:'DejaVu Sans',sans-serif;font-weight:700;font-size:28px;color:#E0A92E}
+.live{position:absolute;left:70px;top:150px;display:flex;align-items:center;gap:14px;font-family:Anton;font-weight:400;font-size:32px;letter-spacing:5px;color:#E0A92E}
+.live i{display:block;width:18px;height:18px;border-radius:9px;background:#FF6B5E}
+.stage{position:absolute;left:70px;right:70px;top:230px;bottom:140px;display:flex;flex-direction:column;justify-content:center;gap:44px}
+.ft{position:absolute;left:70px;right:70px;bottom:46px;font-family:'DejaVu Sans',sans-serif;font-weight:400;font-size:26px;color:#8FA2C0;display:flex;justify-content:space-between}
+.c{text-align:center}.row{display:flex;align-items:center;justify-content:center;gap:30px}
+.an{font-family:Anton;font-weight:400}.r{color:#FF6B5E}.g{color:#E0A92E}.gr{color:#4CD07D}.mut{color:#B9C6DB;font-weight:400}
+.t{font-size:80px;line-height:1.28}.t2{font-size:60px;line-height:1.3}.p{font-size:46px;line-height:1.5;font-weight:400}
+.circ{border-radius:50%;background:#16294A;border:4px solid #E0A92E66;display:flex;align-items:center;justify-content:center;flex:none}
+.card{background:#16294A;border:3px solid #FBF7EC22;border-radius:30px;padding:30px 36px}
+.chip{display:inline-block;border:4px solid #E0A92E;border-radius:50px;padding:10px 34px;font-family:Anton;font-weight:400;font-size:46px;letter-spacing:3px;color:#E0A92E}
+.jar{background:#E0A92E18;border-left:10px solid #E0A92E;border-radius:6px 28px 28px 6px;padding:28px 38px}
+.jar .lab{font-size:26px;color:#E0A92E;letter-spacing:1px}.jar .tm{font-size:46px;margin:6px 0 4px}.jar .mn{font-size:40px;line-height:1.5;font-weight:400}
+.arrow{font-family:Anton;font-weight:400;font-size:80px;color:#E0A92E}
+.illus{font-family:'DejaVu Sans',sans-serif;font-weight:400;font-size:22px;color:#8FA2C0;letter-spacing:1px}
