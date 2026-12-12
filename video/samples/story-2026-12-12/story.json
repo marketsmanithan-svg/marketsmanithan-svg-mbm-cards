@@ -1,0 +1,75 @@
+{
+ "date": "12 Dec 2026",
+ "scenes": [
+  {
+   "seconds": 8,
+   "energy": 1.0,
+   "kick": "BUZZING THIS WEEK",
+   "shake": [
+    1.6,
+    4.0
+   ],
+   "hits": [
+    1.6,
+    4.0
+   ],
+   "pace": 1.2,
+   "body": "<div class=c><div class=\"mv t2 mut\" data-in=\"0.2\" data-anim=\"up\" style=\"\">അമേരിക്കയിൽ ഒരു തീരുമാനം...</div><div class=\"mv an\" data-in=\"0.8\" data-anim=\"stamp\" data-dur=\"0.45\" style=\"font-size:170px;line-height:1.1;margin-top:10px\">SENSEX</div><div class=row style=\"margin-top:10px\"><div class=\"mv \" data-in=\"1.6\" data-anim=\"wipeup\" data-dur=\"0.6\" style=\"\">{{icon:chart_down:150:#FF6B5E}}</div><div class=\"mv cnt an r\" data-in=\"1.6\" data-anim=\"fade\" data-to=\"672\" data-pre=\"−\" data-suf=\"\" data-fs=\"190\" data-color=\"#FF6B5E\" data-dur=\"0.4\" style=\"font-size:190px;line-height:1.1;width:430px\">−672</div></div><div class=row><div class=\"mv \" data-in=\"4.0\" data-anim=\"wipeup\" data-dur=\"0.6\" style=\"\">{{icon:chart_up:150:#4CD07D}}</div><div class=\"mv cnt an gr\" data-in=\"4.0\" data-anim=\"fade\" data-to=\"765\" data-pre=\"+\" data-suf=\"\" data-fs=\"190\" data-color=\"#4CD07D\" data-dur=\"0.4\" style=\"font-size:190px;line-height:1.1;width:430px\">+765</div></div><div class=\"mv t\" data-in=\"5.2\" data-anim=\"up\" style=\"margin-top:30px\">അടുത്ത ദിവസം തിരിച്ചുകയറി!<br><span class=g>എങ്ങനെ?</span></div></div>",
+   "voiceover": "ഒരു രാത്രി... അമേരിക്കയിൽ ഒരു തീരുമാനം വന്നു. | പിറ്റേന്ന്, നമ്മുടെ Sensex 672 പോയിന്റ് താഴേക്ക് വീണു! || പക്ഷേ... അതിനടുത്ത ദിവസം, Wall Street മൂന്ന് ശതമാനം തകർന്നപ്പോൾ — Sensex 765 പോയിന്റ് തിരിച്ചുകയറി! || എന്താണ് ആ തീരുമാനം? ലോകം വീണപ്പോൾ ഇന്ത്യ എങ്ങനെ ഉയർന്നു? | വാ... നോക്കാം!"
+  },
+  {
+   "seconds": 10,
+   "energy": 0.7,
+   "kick": "WHAT HAPPENED · 9–11 DEC",
+   "body": "<div class=\"mv t\" data-in=\"0.1\" data-anim=\"up\" style=\"\">മൂന്ന് ദിവസം, <span class=g>മൂന്ന് രംഗങ്ങൾ</span></div><div class=\"mv card\" data-in=\"0.8\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:30px\"><div class=\"an\" style=\"font-size:64px;color:#E0A92E;width:170px\">9 DEC</div><div><div class=t2 style=\"color:#FBF7EC\">US Fed പലിശ കൂട്ടി</div><div class=\"p mut\">പുതിയ നിരക്ക്: 4%–4.25%</div></div></div></div><div class=\"mv card\" data-in=\"2.2\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:30px\"><div class=\"an\" style=\"font-size:64px;color:#E0A92E;width:170px\">10 DEC</div><div><div class=t2 style=\"color:#FF6B5E\">Sensex −672.68</div><div class=\"p mut\">ക്ലോസ് 83,839.77<br>Nifty −0.94%</div></div></div></div><div class=\"mv card\" data-in=\"3.6\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:30px\"><div class=\"an\" style=\"font-size:64px;color:#E0A92E;width:170px\">11 DEC</div><div><div class=t2 style=\"color:#4CD07D\">Sensex +765.42</div><div class=\"p mut\">ക്ലോസ് 84,605.19<br>Nifty 25,921.80</div></div></div></div>",
+   "voiceover": "ആദ്യം, ഈ ആഴ്ച എന്താണ് സംഭവിച്ചതെന്ന് നോക്കാം. | ഡിസംബർ ഒൻപതിന്, അമേരിക്കയുടെ central bank ആയ Federal Reserve, പലിശ നിരക്ക് കാൽ ശതമാനം കൂട്ടി — നാല് മുതൽ നാലേകാൽ ശതമാനം വരെ. || പിറ്റേന്ന്, ഡിസംബർ പത്തിന്, Sensex 672 പോയിന്റ് ഇടിഞ്ഞ് 83,839-ൽ ക്ലോസ് ചെയ്തു. Nifty ഏകദേശം ഒരു ശതമാനം താഴെ, 25,719-ൽ. || പക്ഷേ... വെള്ളിയാഴ്ച, ഡിസംബർ പതിനൊന്നിന്, കഥ മാറി! | Sensex 765 പോയിന്റ് ഉയർന്ന് 84,605-ലും, Nifty 25,921-ലും ക്ലോസ് ചെയ്തു."
+  },
+  {
+   "seconds": 10,
+   "energy": 0.75,
+   "kick": "THE TRIGGER",
+   "hits": [
+    1.4
+   ],
+   "body": "<div class=c><div class=\"mv \" data-in=\"0.2\" data-anim=\"pop\" style=\"\">{{icon:bank:200:#E0A92E}}</div><div class=\"mv an\" data-in=\"0.8\" data-anim=\"stamp\" data-dur=\"0.4\" style=\"font-size:120px\">US FED</div><div class=row><div class=\"mv cnt an r\" data-in=\"1.4\" data-anim=\"fade\" data-to=\"0.25\" data-dec=\"2\" data-pre=\"+\" data-suf=\"%\" data-fs=\"150\" data-color=\"#FF6B5E\" data-dur=\"0.5\" style=\"font-size:150px;line-height:1.1;\">+0.25%</div></div><div class=\"mv t2\" data-in=\"2.4\" data-anim=\"up\" style=\"\">ഈ വർഷത്തെ രണ്ടാമത്തെ വർധന</div><div class=\"mv card\" data-in=\"3.6\" data-anim=\"left\" style=\"margin-top:30px;text-align:left\"><div class=row style=\"justify-content:flex-start;gap:24px\">{{icon:flame:90:#FF6B5E}}<span class=t2>കാരണം: <span class=r>വിലക്കയറ്റം</span></span></div></div><div class=\"mv p\" data-in=\"5.0\" data-anim=\"up\" style=\"margin-top:24px\">2027-ൽ രണ്ട് വർധന കൂടി ഉണ്ടായേക്കാമെന്ന് Fed സൂചന</div></div>",
+   "voiceover": "അപ്പോൾ, എന്തിനാണ് Fed പലിശ കൂട്ടിയത്? || ഉത്തരം... വിലക്കയറ്റം! | അമേരിക്കയിൽ വിലക്കയറ്റം കുറെ കാലമായി ഉയർന്ന് നിൽക്കുകയാണ്. അത് പിടിച്ചുനിർത്താനാണ് ഈ നീക്കം. ഇത് ഈ വർഷത്തെ രണ്ടാമത്തെ വർധനയാണ്. || പക്ഷേ വിപണിയെ ശരിക്കും പേടിപ്പിച്ചത് അടുത്ത സൂചനയാണ്. | 2027-ലും രണ്ട് തവണ കൂടി പലിശ കൂട്ടിയേക്കാം എന്ന് Fed സൂചന നൽകി! || ഇതോടെ, ഡിസംബർ പത്തിന് NSE-യിലെ പതിനാറ് sectoral indices-ഉം ചുവപ്പിലായി. IT ഓഹരികളാണ് ഏറ്റവും കൂടുതൽ വീണത്."
+  },
+  {
+   "seconds": 11,
+   "energy": 0.6,
+   "kick": "SIMPLE MEANING",
+   "body": "<div class=\"mv t\" data-in=\"0.1\" data-anim=\"up\" style=\"\">US പലിശ കൂടിയാൽ <span class=g>ഇന്ത്യയ്ക്ക്</span> എന്ത്?</div><div class=row style=\"gap:20px\"><div class=\"mv \" data-in=\"0.7\" data-anim=\"pop\" style=\"\"><div class=circ style=\"width:220px;height:220px\">{{icon:rupee:120}}</div><div class=\"p c\" style=\"margin-top:10px\">ഇന്ത്യൻ ഓഹരി</div></div><div class=\"mv arrow\" data-in=\"1.6\" data-anim=\"wipe\" data-dur=\"0.8\" style=\"\">→ → →</div><div class=\"mv \" data-in=\"2.4\" data-anim=\"pop\" style=\"\"><div class=circ style=\"width:220px;height:220px;border-color:#4CD07D\">{{icon:bank:120:#4CD07D}}</div><div class=\"p c\" style=\"margin-top:10px\">US ബോണ്ട് <span class=gr>% ↑</span></div></div></div><div class=\"mv illus c\" data-in=\"1.0\" data-anim=\"fade\" style=\"\">ILLUSTRATION</div><div class=\"mv card\" data-in=\"3.6\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:24px\">{{icon:laptop:90:#E0A92E}}<span class=p>IT കമ്പനികളുടെ വലിയ client-കൾ അമേരിക്കയിലാണ്</span></div></div><div class=\"mv jar\" data-in=\"5.0\" data-anim=\"up\" style=\"\"><div class=lab>ഇതെന്താ? · SIMPLE MEANING</div><div class=tm>FII (Foreign Institutional Investor)</div><div class=mn>ഇന്ത്യൻ ഓഹരികളിൽ പണം ഇടുന്ന വിദേശ വൻകിട നിക്ഷേപകർ. പലിശ എവിടെ കൂടുതലാണോ, പണം അങ്ങോട്ട് ഒഴുകാം.</div></div>",
+   "voiceover": "ഇനി, അമേരിക്കയിലെ പലിശ നമ്മളെ എങ്ങനെ ബാധിക്കുന്നു എന്ന് ലളിതമായി നോക്കാം. || നിങ്ങളുടെ നാട്ടിലെ ഒരു ബാങ്ക്, പെട്ടെന്ന് FD പലിശ കൂട്ടി എന്ന് കരുതുക. | റിസ്ക് ഇല്ലാതെ കൂടുതൽ പലിശ കിട്ടുമെങ്കിൽ, പലരും അങ്ങോട്ട് പണം മാറ്റും, അല്ലേ? || വിദേശ നിക്ഷേപകരും ഇതുപോലെയാണ്. FII എന്നാണ് അവരെ വിളിക്കുന്നത്. | US-ൽ പലിശ കൂടുമ്പോൾ, ഇന്ത്യൻ ഓഹരികളിൽ നിന്ന് കുറച്ച് പണം അമേരിക്കൻ ബോണ്ടുകളിലേക്ക് മാറാം എന്ന ഭയം വരും. || ഇനി IT കമ്പനികൾ. അവരുടെ വലിയ client-കൾ അമേരിക്കയിലാണ്. അവിടെ പലിശ കൂടിയാൽ, ആ കമ്പനികൾ പുതിയ IT പ്രോജക്ടുകൾക്കുള്ള ചെലവ് നീട്ടിവെക്കാം എന്നാണ് ആശങ്ക."
+  },
+  {
+   "seconds": 10,
+   "energy": 0.85,
+   "kick": "THE BIGGER STORM",
+   "hits": [
+    1.0
+   ],
+   "body": "<div class=\"mv t\" data-in=\"0.1\" data-anim=\"up\" style=\"\">പിന്നാലെ <span class=r>Wall Street</span> തകർന്നു</div><div class=\"mv p mut c\" data-in=\"0.6\" data-anim=\"up\" style=\"\">വ്യാഴാഴ്ച രാത്രി (US സമയം 10 DEC)</div><div class=row style=\"align-items:flex-start;gap:16px\"><div class=c style=\"width:300px\"><div class=\"mv \" data-in=\"1.0\" data-anim=\"up\" style=\"\"><div class=t2>Dow</div></div><div class=\"mv cnt an r\" data-in=\"1.3\" data-anim=\"fade\" data-to=\"3.13\" data-dec=\"2\" data-pre=\"−\" data-suf=\"%\" data-fs=\"74\" data-color=\"#FF6B5E\" data-dur=\"1.0\" style=\"font-size:74px;line-height:1.1;display:block\">−3.13%</div><div class=\"mv \" data-in=\"1.0\" data-anim=\"wipe\" data-dur=\"1.0\" style=\"height:300px;background:linear-gradient(#FF6B5E,#9C3A32);border-radius:0 0 24px 24px;margin-top:12px\"></div></div><div class=c style=\"width:300px\"><div class=\"mv \" data-in=\"1.6\" data-anim=\"up\" style=\"\"><div class=t2>S&amp;P 500</div></div><div class=\"mv cnt an r\" data-in=\"1.9000000000000001\" data-anim=\"fade\" data-to=\"2.91\" data-dec=\"2\" data-pre=\"−\" data-suf=\"%\" data-fs=\"74\" data-color=\"#FF6B5E\" data-dur=\"1.0\" style=\"font-size:74px;line-height:1.1;display:block\">−2.91%</div><div class=\"mv \" data-in=\"1.6\" data-anim=\"wipe\" data-dur=\"1.0\" style=\"height:280px;background:linear-gradient(#FF6B5E,#9C3A32);border-radius:0 0 24px 24px;margin-top:12px\"></div></div><div class=c style=\"width:300px\"><div class=\"mv \" data-in=\"2.2\" data-anim=\"up\" style=\"\"><div class=t2>Nasdaq</div></div><div class=\"mv cnt an r\" data-in=\"2.5\" data-anim=\"fade\" data-to=\"3.03\" data-dec=\"2\" data-pre=\"−\" data-suf=\"%\" data-fs=\"74\" data-color=\"#FF6B5E\" data-dur=\"1.0\" style=\"font-size:74px;line-height:1.1;display:block\">−3.03%</div><div class=\"mv \" data-in=\"2.2\" data-anim=\"wipe\" data-dur=\"1.0\" style=\"height:290px;background:linear-gradient(#FF6B5E,#9C3A32);border-radius:0 0 24px 24px;margin-top:12px\"></div></div></div><div class=\"mv card\" data-in=\"4.0\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:24px\">{{icon:laptop:90:#FF6B5E}}<span class=p>AI കമ്പനികളുടെ വൻ ചെലവിനെ കുറിച്ച് സംശയം</span></div></div>",
+   "voiceover": "കഥ അവിടെ തീർന്നില്ല! || വ്യാഴാഴ്ച രാത്രി, അമേരിക്കൻ വിപണി കുത്തനെ ഇടിഞ്ഞു. | Dow Jones മൂന്ന് ശതമാനത്തിലധികം, Nasdaq മൂന്ന് ശതമാനം, S&P 500 ഏകദേശം മൂന്ന് ശതമാനം. || കാരണം? | Fed-ന്റെ കടുത്ത നിലപാട് ഒരു വശത്ത്. മറുവശത്ത്, Nvidia പിന്തുണയുള്ള ഒരു cloud കമ്പനി, ഒരു data centre പദ്ധതി നിർത്തിവെച്ചു എന്ന വാർത്ത. || AI-ക്ക് വേണ്ടി കമ്പനികൾ ചെലവാക്കുന്ന കോടികൾ, ശരിക്കും ലാഭം തരുമോ? എന്ന സംശയം വീണ്ടും ശക്തമായി."
+  },
+  {
+   "seconds": 10,
+   "energy": 0.95,
+   "kick": "THE TWIST · 11 DEC",
+   "shake": [
+    1.2
+   ],
+   "hits": [
+    1.2
+   ],
+   "body": "<div class=\"mv t c\" data-in=\"0.1\" data-anim=\"up\" style=\"\">ലോകം വീണു...<br><span class=gr>ഇന്ത്യ ഉയർന്നു!</span></div><div class=row><div class=\"mv \" data-in=\"1.2\" data-anim=\"wipeup\" data-dur=\"0.5\" style=\"\">{{icon:chart_up:140:#4CD07D}}</div><div class=\"mv cnt an gr\" data-in=\"1.2\" data-anim=\"fade\" data-to=\"0.91\" data-dec=\"2\" data-pre=\"+\" data-suf=\"%\" data-fs=\"150\" data-color=\"#4CD07D\" data-dur=\"0.6\" style=\"font-size:150px;line-height:1.1;width:420px\">+0.91%</div></div><div class=\"mv p mut c\" data-in=\"1.8\" data-anim=\"up\" style=\"\">Sensex · 11 DEC</div><div class=\"mv card\" data-in=\"2.8\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:24px\">{{icon:flame:84:#E0A92E}}<span class=t2>Crude വില ഇടിഞ്ഞു</span></div></div><div class=\"mv card\" data-in=\"3.8\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:24px\">{{icon:car:84:#E0A92E}}<span class=t2>Auto, Bank ഓഹരികൾ മുന്നിൽ</span></div></div><div class=\"mv card\" data-in=\"4.8\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:24px\">{{icon:rupee:84:#E0A92E}}<span class=t2>ആഭ്യന്തര നിക്ഷേപകർ വാങ്ങി</span></div></div>",
+   "voiceover": "ഇനിയാണ് ട്വിസ്റ്റ്! || വെള്ളിയാഴ്ച രാവിലെ, ഇന്ത്യൻ വിപണി താഴ്ന്നാണ് തുറന്നത്. പക്ഷേ ദിവസം അവസാനിച്ചപ്പോൾ... Sensex ഏകദേശം ഒരു ശതമാനം ഉയർന്നു! || എന്തുകൊണ്ട്? | ഒന്ന്... ഇറാൻ സംഘർഷം അയയുന്നു എന്ന പ്രതീക്ഷയിൽ crude oil വില കുത്തനെ ഇടിഞ്ഞു. നമ്മൾ എണ്ണ ഇറക്കുമതി ചെയ്യുന്ന രാജ്യമാണ്, അതുകൊണ്ട് ഇത് ഇന്ത്യയ്ക്ക് ആശ്വാസമാണ്. | രണ്ട്... Tata Motors, Axis Bank, IndiGo പോലുള്ള auto, bank, aviation ഓഹരികൾ മുന്നിൽ നിന്നു. | മൂന്ന്... റിപ്പോർട്ടുകൾ പ്രകാരം, ഇന്ത്യയിലെ ആഭ്യന്തര നിക്ഷേപകർ ഇടിവിൽ വാങ്ങിക്കൂട്ടി. || പക്ഷേ ശ്രദ്ധിക്കുക — അന്നും IT ഓഹരികൾ താഴെയായിരുന്നു."
+  },
+  {
+   "seconds": 9,
+   "energy": 1.0,
+   "kick": "REMEMBER",
+   "body": "<div class=\"mv t\" data-in=\"0.1\" data-anim=\"up\" style=\"\"><span class=g>പക്ഷേ... ഓർക്കുക</span></div><div class=\"mv \" data-in=\"0.6\" data-anim=\"up\" style=\"\"><span class=p>• Fed ഇനിയും പലിശ കൂട്ടുമോ എന്നത് US വിലക്കയറ്റ കണക്കുകളെ ആശ്രയിച്ചിരിക്കും.</span></div><div class=\"mv \" data-in=\"1.2\" data-anim=\"up\" style=\"\"><span class=p>• ഒന്നോ രണ്ടോ ദിവസത്തെ നീക്കം ദീർഘകാല ട്രെൻഡ് ആകണമെന്നില്ല.</span></div><div class=\"mv jar\" data-in=\"2.0\" data-anim=\"up\" style=\"\"><div class=mn>ഇത് വിദ്യാഭ്യാസ, വിവര ആവശ്യങ്ങൾക്ക് മാത്രമുള്ളതാണ്. നിക്ഷേപ ഉപദേശമല്ല.</div></div><div class=c><div class=\"mv \" data-in=\"3.2\" data-anim=\"pop\" style=\"\"><div class=circ style=\"width:240px;height:240px;margin:0 auto\"><img src=\"file:///home/claude/marketsmanithan-svg-mbm-cards/video/icon_white.png\" style=\"width:150px\"></div></div><div class=\"mv an g\" data-in=\"4.0\" data-anim=\"up\" style=\"font-size:80px;margin-top:26px\">Follow · Save · Share</div></div>",
+   "voiceover": "പക്ഷേ... ഒന്ന് ഓർക്കുക! || Fed ഇനി എത്ര തവണ പലിശ കൂട്ടും എന്നത്, വരും മാസങ്ങളിലെ അമേരിക്കൻ വിലക്കയറ്റ കണക്കുകളെ ആശ്രയിച്ചിരിക്കും. ഇത് ഇപ്പോൾ ആർക്കും ഉറപ്പിച്ച് പറയാനാകില്ല. | ഒന്നോ രണ്ടോ ദിവസത്തെ വിപണി നീക്കം, ഒരു ദീർഘകാല ട്രെൻഡ് ആകണമെന്നില്ല. || ഈ വീഡിയോ വിദ്യാഭ്യാസ ആവശ്യത്തിന് മാത്രമുള്ളതാണ്, നിക്ഷേപ ഉപദേശമല്ല. || ഇതുപോലുള്ള വിപണി വാർത്തകൾ, ലളിതമായ മലയാളത്തിൽ അറിയാൻ... | ഇപ്പോൾ തന്നെ Markets By Manithan follow ചെയ്യൂ!"
+  }
+ ]
+}
