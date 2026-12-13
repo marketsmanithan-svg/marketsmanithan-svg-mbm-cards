@@ -1,0 +1,60 @@
+{
+ "scenes": [
+  {
+   "kick": "CIRCUIT LIMIT · ഭാഗം 1",
+   "seconds": 8,
+   "body": "<div class=big>Circuit limit<br>എന്നാൽ <span class=r>എന്ത്?</span></div><div class=sub>വാർത്തകളിലെ 'upper circuit', 'lower circuit', 'trading halt' ഇന്ന് ലളിതമായി</div>",
+   "next": "വില നിയന്ത്രണം വിട്ട് ഓടിയാൽ?",
+   "voiceover": "'Upper circuit അടിച്ചു', 'lower circuit-ൽ വീണു'... കേട്ടിട്ടില്ലേ? എന്താണ് ഈ circuit? ഇന്ന് ലളിതമായി നോക്കാം."
+  },
+  {
+   "kick": "ഭാഗം 2 · പ്രശ്നം",
+   "seconds": 8,
+   "body": "<div class=mid>ഒരു വാർത്ത വരുന്നു. എല്ലാവരും <span class=r>ഒരുമിച്ച് വിൽക്കാൻ</span> ഓടുന്നു.</div><div class=box>പേടി കൂടുമ്പോൾ ആലോചിക്കാതെ order വരും. വില മിനിറ്റുകൾക്കുള്ളിൽ വല്ലാതെ ഇടിയാം. തിരിച്ചും സംഭവിക്കാം.</div>",
+   "next": "ഇതിന് exchange-ന്റെ brake",
+   "voiceover": "ആദ്യം പ്രശ്നം. ഒരു വാർത്ത കേട്ട് എല്ലാവരും ഒരുമിച്ച് വിറ്റാൽ, വില കുത്തനെ ഇടിയും. ആലോചിക്കാൻ സമയം കിട്ടില്ല."
+  },
+  {
+   "kick": "ഭാഗം 3 · പരിഹാരം",
+   "seconds": 9,
+   "body": "<div class=mid><span class=r>Circuit limit</span> = ഒരു ദിവസം വില എത്ര വരെ പോകാം എന്ന പരിധി.</div><div class=sub>ഉദാഹരണം: ഇന്നലെ ₹100, band 10%</div><div class=row><div class=tile><div class=v>₹90</div><div class=l>Lower circuit</div></div><div class=tile><div class=v>₹110</div><div class=l>Upper circuit</div></div></div>",
+   "next": "എല്ലാ ഓഹരിക്കും 10% ആണോ?",
+   "voiceover": "അതിനുള്ള brake ആണ് circuit limit. ഉദാഹരണം: ഇന്നലെ വില നൂറ് രൂപ, band പത്ത് ശതമാനം. ഇന്ന് തൊണ്ണൂറിനും നൂറ്റിപ്പത്തിനും ഇടയിൽ മാത്രം."
+  },
+  {
+   "kick": "ഭാഗം 4 · ഓഹരികൾ",
+   "seconds": 9,
+   "body": "<div class=mid>എല്ലാ ഓഹരിക്കും ഒരേ പരിധിയല്ല.</div><div class=tile><div class=v style='font-size:120px'>2 · 5 · 10 · 20%</div><div class=l>NSE-യിലെ price band-കൾ</div></div><div class=box>F&amp;O ഉള്ള ഓഹരികൾക്ക് fixed price band ഇല്ല. പകരം 10% operating range ഉണ്ട്.</div>",
+   "next": "Market മുഴുവനും നിൽക്കുമോ?",
+   "voiceover": "പക്ഷേ എല്ലാ ഓഹരിക്കും ഒരേ പരിധിയല്ല. രണ്ട്, അഞ്ച്, പത്ത്, ഇരുപത് ശതമാനം band-കളുണ്ട്. F and O ഓഹരികൾക്ക് fixed band ഇല്ല."
+  },
+  {
+   "kick": "ഭാഗം 5 · MARKET",
+   "seconds": 9,
+   "body": "<div class=mid>Sensex അല്ലെങ്കിൽ Nifty 50 <span class=r>വല്ലാതെ</span> ചലിച്ചാൽ market മുഴുവൻ നിൽക്കും.</div><div class=tile style='text-align:center'><div class=v style='font-size:130px'>10 · 15 · 20%</div><div class=l>Market-wide circuit breaker</div></div><div class=box>കൂടിയാലും കുറഞ്ഞാലും ബാധകം. Equity, equity derivative market-കൾ ഒരുമിച്ച് halt.</div>",
+   "next": "എത്ര നേരം നിർത്തും?",
+   "voiceover": "ഓഹരിക്ക് മാത്രമല്ല, market മുഴുവനും brake ഉണ്ട്. Sensex അല്ലെങ്കിൽ Nifty പത്ത്, പതിനഞ്ച്, ഇരുപത് ശതമാനം ചലിച്ചാൽ trading നിർത്തും."
+  },
+  {
+   "kick": "ഭാഗം 6 · HALT സമയം",
+   "seconds": 9,
+   "body": "<div class=box style='font-size:50px;padding:30px 44px'><span style='color:#B3261E'>10%</span><br>1 PM-ന് മുമ്പ്: 45 മിനിറ്റ്<br>1 - 2:30 PM: 15 മിനിറ്റ്<br>2:30 PM മുതൽ: halt ഇല്ല</div><div class=box style='font-size:50px;padding:30px 44px'><span style='color:#B3261E'>15%</span><br>1 PM-ന് മുമ്പ്: 1 hr 45 min<br>1 - 2 PM: 45 മിനിറ്റ്<br>2 PM മുതൽ: അന്ന് മുഴുവൻ</div><div class=box style='font-size:50px;padding:30px 44px'><span style='color:#B3261E'>20%</span>: എപ്പോഴായാലും അന്ന് മുഴുവൻ</div>",
+   "next": "വാർത്തയിൽ കണ്ടാൽ?",
+   "voiceover": "എത്ര നേരം? അത് എപ്പോൾ സംഭവിച്ചു എന്ന് അനുസരിച്ചിരിക്കും. ഒരു മണിക്ക് മുമ്പ് പത്ത് ശതമാനമായാൽ നാൽപ്പത്തിയഞ്ച് മിനിറ്റ്. ഇരുപതായാൽ അന്ന് മുഴുവൻ."
+  },
+  {
+   "kick": "ഭാഗം 7 · വാർത്തയിൽ",
+   "seconds": 9,
+   "body": "<div class=mid style='font-size:68px'>'<span class=r>Upper circuit</span>' = ആ ദിവസത്തെ ഉയർന്ന പരിധി തൊട്ടു.</div><div class=box style='font-size:52px'>എതിർവശത്ത് ആളില്ലെങ്കിൽ നിങ്ങളുടെ order നടക്കണമെന്നില്ല.</div><div class=box style='font-size:52px'>ഇത് വാങ്ങാനോ വിൽക്കാനോ ഉള്ള സൂചനയല്ല.</div>",
+   "next": "ചുരുക്കത്തിൽ",
+   "voiceover": "അപ്പോൾ വാർത്തയിലെ upper circuit എന്നാൽ, അന്നത്തെ ഉയർന്ന പരിധി തൊട്ടു എന്നാണ്. എതിർവശത്ത് ആളില്ലെങ്കിൽ order നടക്കില്ല. ഇത് സൂചനയല്ല, വിവരം മാത്രം."
+  },
+  {
+   "kick": "ചുരുക്കത്തിൽ",
+   "seconds": 9,
+   "body": "<div class=box>1. Circuit = ദിവസത്തെ വില പരിധി<br>2. ഓഹരി band: 2, 5, 10, 20%<br>3. Market halt: 10, 15, 20%</div><div class=box style='font-size:46px'>ഇത് വിദ്യാഭ്യാസ, വിവര ആവശ്യങ്ങൾക്ക് മാത്രമുള്ളതാണ്. നിക്ഷേപ ഉപദേശമല്ല.</div><div class=sub>Follow · Save · Share</div>",
+   "next": "",
+   "voiceover": "ചുരുക്കത്തിൽ, circuit എന്നത് market-ന്റെ brake ആണ്. ഇത് വിദ്യാഭ്യാസ ആവശ്യത്തിന് മാത്രം, നിക്ഷേപ ഉപദേശമല്ല. Follow ചെയ്യൂ, save ചെയ്യൂ, share ചെയ്യൂ."
+  }
+ ]
+}

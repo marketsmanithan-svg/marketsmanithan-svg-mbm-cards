@@ -1,0 +1,6 @@
+# Evergreen topics already covered (do not repeat)
+- Block deal (sample video)
+- 2026-12-13: Dividend (carousel)
+- 2026-12-13: Bonus vs Stock split (carousel)
+- 2026-12-13: Market cap, large/mid/small (carousel)
+- 2026-12-13: Circuit limits / circuit breaker (video)
