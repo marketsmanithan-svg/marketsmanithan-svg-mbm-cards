@@ -1,0 +1,75 @@
+{
+ "date": "14 Dec 2026",
+ "scenes": [
+  {
+   "seconds": 8,
+   "energy": 1.0,
+   "kick": "BUZZING THIS WEEK",
+   "pace": 1.2,
+   "shake": [
+    1.0,
+    3.0
+   ],
+   "hits": [
+    1.0,
+    3.0
+   ],
+   "body": "<div class=c><div class=\"mv t2 mut\" data-in=\"0.2\" data-anim=\"up\" style=\"\">ഒരുകാലത്തെ സൂപ്പർ startup</div><div class=\"mv an\" data-in=\"1.0\" data-anim=\"stamp\" data-dur=\"0.45\" style=\"font-size:260px;line-height:1.1;margin-top:10px\">OYO</div><div class=row style=\"margin-top:6px\"><div class=\"mv t2\" data-in=\"1.8\" data-anim=\"up\" style=\"\">ഒരു ഓഹരിക്ക്</div><div class=\"mv cnt an g\" data-in=\"1.8\" data-anim=\"fade\" data-to=\"13\" data-pre=\"₹\" data-fs=\"200\" data-color=\"#E0A92E\" data-dur=\"0.6\" style=\"font-size:200px;line-height:1.1;width:380px\">₹13</div></div><div class=\"mv chip\" data-in=\"3.0\" data-anim=\"stamp\" data-dur=\"0.4\" style=\"margin-top:30px;transform:rotate(-4deg);font-size:64px\">IPO OPEN</div><div class=\"mv t\" data-in=\"4.6\" data-anim=\"up\" style=\"margin-top:50px\">ലാഭത്തിൽ ഒരു <span class=r>ട്വിസ്റ്റ്</span>.<br><span class=g>എന്താണത്?</span></div></div>",
+   "voiceover": "ഒരുകാലത്ത്, ഇന്ത്യയിലെ ഏറ്റവും തിളക്കമുള്ള startup-കളിൽ ഒന്ന്... | ഇന്ന്, ഒരു ഓഹരിക്ക് വില... വെറും പതിമൂന്ന് രൂപ! || OYO-യുടെ parent company ആയ PRISM, ഒടുവിൽ share market-ലേക്ക് എത്തി. | പക്ഷേ... രണ്ട് ദിവസം കഴിഞ്ഞിട്ടും, ഈ IPO മുഴുവനായി subscribe ആയിട്ടില്ല! || ലാഭത്തിന് പിന്നിലെ ആ ട്വിസ്റ്റ് എന്താണ്? | വാ... നോക്കാം!"
+  },
+  {
+   "seconds": 10,
+   "energy": 0.7,
+   "kick": "WHAT HAPPENED · 11–15 DEC",
+   "body": "<div class=\"mv t\" data-in=\"0.1\" data-anim=\"up\" style=\"\">PRISM (OYO) <span class=g>IPO</span></div><div class=row style=\"gap:40px\"><div class=\"mv card c\" data-in=\"0.8\" data-anim=\"pop\" style=\"width:450px\"><div class=\"an g\" style=\"font-size:84px;line-height:1.15\">₹12–13</div><div class=\"p\">price band</div></div><div class=\"mv card c\" data-in=\"1.4\" data-anim=\"pop\" style=\"width:450px\"><div class=\"an g\" style=\"font-size:84px;line-height:1.15\">₹3,350 Cr</div><div class=\"p\">IPO size</div></div></div><div class=row style=\"gap:40px\"><div class=\"mv card c\" data-in=\"2.0\" data-anim=\"pop\" style=\"width:450px\"><div class=\"an g\" style=\"font-size:84px;line-height:1.15\">11–15 DEC</div><div class=\"p\">bidding</div></div><div class=\"mv card c\" data-in=\"2.6\" data-anim=\"pop\" style=\"width:450px\"><div class=\"an g\" style=\"font-size:84px;line-height:1.15\">18 DEC</div><div class=\"p\">listing (പ്രതീക്ഷ)</div></div></div><div class=\"mv card\" data-in=\"4.0\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:24px\">{{icon:bank:90:#E0A92E}}<span class=t2>Anchor: <span class=g>₹1,507 Cr</span><br><span class=\"p mut\">LIC, GIC പോലുള്ള വൻകിടക്കാർ</span></span></div></div>",
+   "voiceover": "PRISM-ന്റെ IPO, ഡിസംബർ പതിനൊന്നിന് തുറന്നു. ഡിസംബർ പതിനഞ്ചിനാണ് അവസാന ദിവസം. | ഒരു ഓഹരിക്ക് പന്ത്രണ്ട് മുതൽ പതിമൂന്ന് രൂപ വരെയാണ് price band. മൊത്തം 3,350 കോടി രൂപയാണ് കമ്പനി സമാഹരിക്കുന്നത്. || IPO തുടങ്ങുന്നതിന് തലേദിവസം തന്നെ, LIC, Singapore-ന്റെ GIC പോലുള്ള വൻകിടക്കാർ, anchor investors ആയി 1,507 കോടി രൂപ നിക്ഷേപിച്ചു. | ഡിസംബർ പതിനെട്ടിന് ഓഹരി list ചെയ്യുമെന്നാണ് പ്രതീക്ഷ."
+  },
+  {
+   "seconds": 10,
+   "energy": 0.75,
+   "kick": "IPO SIZE · HALVED",
+   "hits": [
+    2.4
+   ],
+   "body": "<div class=\"mv t2\" data-in=\"0.1\" data-anim=\"up\" style=\"\">IPO വലിപ്പം <span class=r>പകുതിയായി</span></div><div class=row style=\"align-items:flex-end;gap:60px\"><div class=c style=\"width:380px\"><div class=\"mv cnt an mut\" data-in=\"0.6\" data-anim=\"fade\" data-to=\"6650\" data-pre=\"₹\" data-suf=\" Cr\" data-fs=\"96\" data-color=\"#B9C6DB\" data-dur=\"1.0\" style=\"font-size:96px;display:block\">₹6650 Cr</div><div class=\"mv \" data-in=\"0.6\" data-anim=\"wipeup\" data-dur=\"1.0\" style=\"height:300px;background:linear-gradient(#8FA2C0,#4E5F7C);border-radius:24px 24px 0 0;margin-top:14px\"></div><div class=\"p mut\" style=\"margin-top:12px\">ജൂൺ പ്ലാൻ</div></div><div class=c style=\"width:380px\"><div class=\"mv cnt an g\" data-in=\"1.6\" data-anim=\"fade\" data-to=\"3350\" data-pre=\"₹\" data-suf=\" Cr\" data-fs=\"96\" data-color=\"#E0A92E\" data-dur=\"1.0\" style=\"font-size:96px;display:block\">₹3350 Cr</div><div class=\"mv \" data-in=\"1.6\" data-anim=\"wipeup\" data-dur=\"1.0\" style=\"height:151px;background:linear-gradient(#E0A92E,#9C7416);border-radius:24px 24px 0 0;margin-top:14px\"></div><div class=\"p mut\" style=\"margin-top:12px\">ഇപ്പോൾ</div></div></div><div class=\"mv card\" data-in=\"3.4\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:flex-start;gap:24px\">{{icon:rupee:90:#E0A92E}}<span class=t2>₹2,512 Cr → <span class=r>കടം</span> വീട്ടാൻ</span></div></div><div class=\"mv jar\" data-in=\"5.0\" data-anim=\"up\" style=\"\"><div class=lab>ഇതെന്താ? · SIMPLE MEANING</div><div class=tm>Fresh issue</div><div class=mn>കമ്പനി പുതിയ ഓഹരികൾ ഇറക്കുന്നു. പണം മുഴുവൻ കമ്പനിക്ക്. പഴയ ഉടമകൾ ഓഹരി വിൽക്കുന്നില്ല.</div></div>",
+   "voiceover": "ഇനി, ഒരു രസകരമായ കാര്യം. || ഈ വർഷം ജൂണിലെ രേഖകളിൽ, 6,650 കോടി രൂപ സമാഹരിക്കാനായിരുന്നു പദ്ധതി. | ഇപ്പോൾ അത്... ഏകദേശം പകുതിയായി! || ഇത് മുഴുവൻ fresh issue ആണ്. പഴയ ഓഹരി ഉടമകൾ ഒന്നും വിൽക്കുന്നില്ല. പണം മുഴുവൻ കമ്പനിയിലേക്ക്. | ആ പണം കൊണ്ട് എന്ത് ചെയ്യും? || ഏകദേശം 2,512 കോടി രൂപ, കടം തിരിച്ചടയ്ക്കാനാണ്."
+  },
+  {
+   "seconds": 11,
+   "energy": 0.6,
+   "kick": "THE PROFIT TWIST",
+   "body": "<div class=\"mv t\" data-in=\"0.1\" data-anim=\"up\" style=\"\">FY26 ലാഭം: <span class=g>₹994 Cr</span></div><div style=\"position:relative;width:940px;height:200px\"><div class=\"mv \" data-in=\"0.8\" data-anim=\"wipe\" data-dur=\"1.0\" style=\"position:absolute;left:0;top:0;width:940px;height:130px;border-radius:24px;background:#16294A;border:3px solid #FBF7EC22\"></div><div class=\"mv \" data-in=\"1.8\" data-anim=\"wipe\" data-dur=\"1.0\" style=\"position:absolute;left:0;top:0;width:641px;height:130px;border-radius:24px 0 0 24px;background:linear-gradient(90deg,#E0A92E,#B8861C);color:#0E1D38;font-family:Anton;font-size:64px;line-height:130px;text-align:center\">₹678 Cr · TAX CREDIT</div><div class=\"mv an mut\" data-in=\"2.6\" data-anim=\"fade\" style=\"position:absolute;left:660px;top:0;width:280px;font-size:64px;line-height:130px;text-align:center\">₹316 Cr</div><div class=\"mv p\" data-in=\"2.8\" data-anim=\"up\" style=\"position:absolute;left:0;top:140px;width:940px\">ലാഭത്തിന്റെ <span class=g>~68%</span> ഒരു accounting നേട്ടം</div></div><div class=row style=\"gap:24px\"><div class=\"mv \" data-in=\"4.0\" data-anim=\"pop\" style=\"\"><div class=circ style=\"width:200px;height:200px\">{{icon:store:120}}</div></div><div class=\"mv card\" data-in=\"4.6\" data-anim=\"left\" style=\"width:700px\"><span class=p>പഴയ നഷ്ടം → ഭാവിയിൽ കുറവ് tax → ആ നേട്ടം <span class=g>ഇപ്പോൾ</span> കണക്കിൽ</span></div></div><div class=\"mv illus c\" data-in=\"4.0\" data-anim=\"fade\" style=\"\">ILLUSTRATION · കട ഉദാഹരണം മാത്രം</div><div class=\"mv jar\" data-in=\"6.0\" data-anim=\"up\" style=\"\"><div class=lab>ഇതെന്താ? · SIMPLE MEANING</div><div class=tm>Deferred tax credit</div><div class=mn>പഴയ നഷ്ടങ്ങൾ കാരണം ഭാവിയിൽ കുറച്ച് tax മതി. ആ ലാഭം ഇപ്പോൾ തന്നെ കണക്കിൽ ചേർക്കുന്നു. കൈയിൽ കിട്ടുന്ന പണമല്ല.</div></div>",
+   "voiceover": "ഇനിയാണ് ശരിക്കുള്ള ട്വിസ്റ്റ്! || FY26-ൽ, PRISM-ന്റെ ലാഭം 994 കോടി രൂപ. കേൾക്കുമ്പോൾ ഗംഭീരം, അല്ലേ? | പക്ഷേ... അതിൽ ഏകദേശം 678 കോടി രൂപ, deferred tax credit എന്ന ഒരു accounting നേട്ടമാണ്. ലാഭത്തിന്റെ മൂന്നിൽ രണ്ടിലധികം! || ഒരു കടയുടമയ്ക്ക് കഴിഞ്ഞ വർഷങ്ങളിൽ വലിയ നഷ്ടം വന്നു എന്ന് കരുതുക. അതുകൊണ്ട്, ഇനി കുറച്ച് വർഷം അയാൾ കുറച്ച് tax അടച്ചാൽ മതി. | ആ ഭാവിയിലെ tax ലാഭം, ഈ വർഷത്തെ കണക്കിൽ തന്നെ ചേർത്താലോ? || കണക്കിൽ ലാഭം വലുതാകും. പക്ഷേ... കച്ചവടം അത്രയും കൂടിയിട്ടില്ല! | ഇത് നിയമപരമായ രീതിയാണ്. പക്ഷേ, എല്ലാ വർഷവും ആവർത്തിക്കണമെന്നില്ല."
+  },
+  {
+   "seconds": 10,
+   "energy": 0.8,
+   "kick": "SAME COMPANY · TWO MATHS",
+   "hits": [
+    5.2
+   ],
+   "body": "<div class=row style=\"gap:40px\"><div class=\"mv card c\" data-in=\"0.3\" data-anim=\"pop\" style=\"width:450px\"><div class=\"cnt an gr\" data-to=\"50\" data-pre=\"+\" data-suf=\"%\" style=\"font-size:96px;line-height:1.15\">+50%</div><div class=p style=\"font-size:40px;white-space:nowrap\">വരുമാനം ₹9,358 Cr</div></div><div class=\"mv card c\" data-in=\"1.2\" data-anim=\"pop\" style=\"width:450px\"><div class=row style=\"gap:14px\">{{icon:globe:90:#E0A92E}}<span class=\"an g\" style=\"font-size:96px;line-height:1.15\">~84%</span></div><div class=p>ഇന്ത്യക്ക് പുറത്ത്</div></div></div><div class=\"mv t2 c\" data-in=\"2.8\" data-anim=\"up\" style=\"\">P/E (price ÷ ലാഭം)</div><div class=row style=\"gap:30px\"><div class=\"mv c\" data-in=\"3.4\" data-anim=\"left\" style=\"\"><div class=\"an gr\" style=\"font-size:150px;line-height:1.1\">~23x</div><div class=\"p mut\">tax credit ഉൾപ്പെടെ</div></div><div class=\"mv arrow\" data-in=\"4.4\" data-anim=\"wipe\" data-dur=\"0.4\" style=\"\">→</div><div class=\"mv c\" data-in=\"5.2\" data-anim=\"stamp\" data-dur=\"0.4\" style=\"\"><div class=\"an r\" style=\"font-size:150px;line-height:1.1\">~73x</div><div class=\"p mut\">tax credit ഒഴിവാക്കി</div></div></div><div class=\"mv jar\" data-in=\"6.4\" data-anim=\"up\" style=\"\"><div class=lab>ഇതെന്താ? · SIMPLE MEANING</div><div class=tm>P/E ratio</div><div class=mn>ഓഹരി വില, ഒരു ഓഹരിക്കുള്ള ലാഭത്തിന്റെ എത്ര മടങ്ങ് എന്ന കണക്ക്. കൂടുതലാണെങ്കിൽ, വില ലാഭത്തേക്കാൾ ഏറെ മുന്നിൽ.</div></div>",
+   "voiceover": "അപ്പോൾ, OYO-യുടെ കഥ മോശമാണോ? അങ്ങനെ പറയാനാവില്ല! || FY26-ൽ വരുമാനം ഏകദേശം അമ്പത് ശതമാനം ഉയർന്ന്, 9,358 കോടി രൂപയായി. | അതിന്റെ ഏകദേശം എൺപത്തിനാല് ശതമാനവും ഇന്ത്യക്ക് പുറത്ത് നിന്നാണ്. പ്രധാനമായും അമേരിക്കയിൽ നിന്നും യൂറോപ്പിൽ നിന്നും! || പക്ഷേ... Tax credit ഉൾപ്പെടെയുള്ള ലാഭം വെച്ച് നോക്കിയാൽ, P/E ഏകദേശം ഇരുപത്തിമൂന്ന് മടങ്ങ്. | അത് ഒഴിവാക്കിയാൽ... ഏകദേശം എഴുപത്തിമൂന്ന് മടങ്ങ്! || ഒരേ കമ്പനി. രണ്ട് കണക്ക്. | അതാണ് ഈ IPO-യിലെ വലിയ ചർച്ച."
+  },
+  {
+   "seconds": 10,
+   "energy": 0.9,
+   "kick": "DAY 1 · DAY 2",
+   "shake": [
+    6.0
+   ],
+   "hits": [
+    6.0
+   ],
+   "body": "<div class=\"mv t\" data-in=\"0.1\" data-anim=\"up\" style=\"\">നിക്ഷേപകർ <span class=g>എങ്ങനെ?</span></div><div class=\"mv card\" data-in=\"0.8\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:space-between\"><span class=t2>Day 1 · മൊത്തം</span><span class=\"cnt an r\" data-to=\"40\" data-suf=\"%\" style=\"font-size:90px\">40%</span></div></div><div class=\"mv card\" data-in=\"2.0\" data-anim=\"left\" style=\"border-color:#4CD07D\"><div class=row style=\"justify-content:space-between\"><span class=t2>Day 1 · ജീവനക്കാർ</span><span class=\"an gr\" style=\"font-size:90px\">~3x</span></div></div><div class=\"mv card\" data-in=\"3.4\" data-anim=\"left\" style=\"\"><div class=row style=\"justify-content:space-between\"><span class=t2>Day 2 · Retail</span><span class=\"an gr\" style=\"font-size:72px\">FULL</span></div><div class=\"p mut\">റിപ്പോർട്ടുകൾ പ്രകാരം · മൊത്തം ഇപ്പോഴും 100%-ൽ താഴെ</div></div><div class=\"mv chip c\" data-in=\"6.0\" data-anim=\"stamp\" data-dur=\"0.4\" style=\"font-family:FreeSans;font-weight:700;font-size:50px;align-self:center\">അവസാന ദിവസം: 15 DEC</div><div class=\"mv jar\" data-in=\"7.2\" data-anim=\"up\" style=\"\"><div class=lab>ഇതെന്താ? · SIMPLE MEANING</div><div class=tm>Subscription</div><div class=mn>IPO-യിൽ ഇറക്കിയ ഓഹരികൾക്ക് എത്ര അപേക്ഷ വന്നു എന്ന കണക്ക്. 100% = എല്ലാ ഓഹരിക്കും അപേക്ഷ.</div></div>",
+   "voiceover": "നിക്ഷേപകർ എങ്ങനെ പ്രതികരിച്ചു? || ആദ്യ ദിവസം, IPO വെറും നാൽപ്പത് ശതമാനം മാത്രം subscribe ആയി. | പക്ഷേ... ജീവനക്കാർക്കുള്ള ഭാഗം, മൂന്ന് മടങ്ങോളം! || രണ്ടാം ദിവസം, റിപ്പോർട്ടുകൾ പ്രകാരം retail ഭാഗം മുഴുവനായി നിറഞ്ഞു. പക്ഷേ മൊത്തം IPO, ഇപ്പോഴും നൂറ് ശതമാനത്തിൽ താഴെ. || ഇത് മോശം സൂചനയാണോ? | ഉറപ്പിക്കാൻ പറ്റില്ല! വലിയ സ്ഥാപന നിക്ഷേപകർ, പലപ്പോഴും അവസാന ദിവസമാണ് bid ചെയ്യാറുള്ളത്. | അതുകൊണ്ട്, ഡിസംബർ പതിനഞ്ചിലെ അവസാന കണക്കാണ് യഥാർത്ഥ ചിത്രം."
+  },
+  {
+   "seconds": 9,
+   "energy": 1.0,
+   "kick": "REMEMBER",
+   "body": "<div class=\"mv t\" data-in=\"0.1\" data-anim=\"up\" style=\"\"><span class=g>ഓർക്കുക</span></div><div class=\"mv \" data-in=\"0.6\" data-anim=\"up\" style=\"\"><span class=p>• IPO-യിൽ listing ലാഭം ഉറപ്പില്ല.</span></div><div class=\"mv \" data-in=\"1.2\" data-anim=\"up\" style=\"\"><span class=p>• ലാഭത്തിന്റെ തലക്കെട്ട് മാത്രമല്ല, അതിന്റെ ഉള്ളടക്കവും നോക്കണം.</span></div><div class=\"mv jar\" data-in=\"2.0\" data-anim=\"up\" style=\"\"><div class=mn>ഇത് വിദ്യാഭ്യാസ, വിവര ആവശ്യങ്ങൾക്ക് മാത്രമുള്ളതാണ്. നിക്ഷേപ ഉപദേശമല്ല.</div></div><div class=c><div class=\"mv \" data-in=\"3.2\" data-anim=\"pop\" style=\"\"><div class=circ style=\"width:240px;height:240px;margin:0 auto\"><img src=\"file:///home/claude/marketsmanithan-svg-mbm-cards/video/icon_white.png\" style=\"width:150px\"></div></div><div class=\"mv an g\" data-in=\"4.0\" data-anim=\"up\" style=\"font-size:80px;margin-top:26px\">Follow · Save · Share</div></div>",
+   "voiceover": "പക്ഷേ... ഒന്ന് ഓർക്കുക! || ഒരു IPO-യിൽ, listing ദിവസം ലാഭം കിട്ടുമെന്ന് ആർക്കും ഉറപ്പ് പറയാനാവില്ല. | ലാഭം എത്ര എന്ന് മാത്രമല്ല, അത് എവിടെ നിന്ന് വന്നു എന്നും നോക്കണം. അതാണ് ഈ കഥയുടെ പാഠം. || ഈ വീഡിയോ വിദ്യാഭ്യാസ ആവശ്യത്തിന് മാത്രമുള്ളതാണ്, നിക്ഷേപ ഉപദേശമല്ല. || ഇതുപോലുള്ള വിപണി കഥകൾ, ലളിതമായ മലയാളത്തിൽ അറിയാൻ... | ഇപ്പോൾ തന്നെ Markets By Manithan follow ചെയ്യൂ!"
+  }
+ ]
+}
