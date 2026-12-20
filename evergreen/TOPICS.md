@@ -4,3 +4,7 @@
 - 2026-12-13: Bonus vs Stock split (carousel)
 - 2026-12-13: Market cap, large/mid/small (carousel)
 - 2026-12-13: Circuit limits / circuit breaker (video)
+- 2026-12-20: Sensex vs Nifty 50 (carousel)
+- 2026-12-20: SIP (carousel)
+- 2026-12-20: IPO basics (carousel)
+- 2026-12-20: Repo rate (video)
